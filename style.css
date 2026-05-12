@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+    background: linear-gradient(135deg, #b8e0ff 0%, #ffe4d6 100%);
+}
+
+.wrap {
+    max-width: 720px;
+    margin: 2rem auto;
+    padding: 1.5rem 2rem 2rem;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+table.form-table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+table.form-table th,
+table.form-table td {
+    border: 3px solid #333;
+    padding: 0.5rem 0.75rem;
+    vertical-align: top;
+}
+
+table.form-table th {
+    width: 12em;
+    text-align: left;
+    font-weight: normal;
+    background: #f5f5f5;
+}
+
+aside.sidebar nav ul {
+    margin: 0.5rem 0 0;
+    padding-left: 1.25rem;
+}
+
+.actions {
+    margin-top: 1rem;
+}
+
+footer {
+    margin-top: 2rem;
+    padding: 1rem;
+    background: #e8e8e8;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.form-error {
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    border: 2px solid #a30a0a;
+    background: #fff0f0;
+    color: #a30a0a;
+    border-radius: 6px;
+}
